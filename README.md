@@ -11,11 +11,11 @@
 
 | DATE | ARTICLE |
 | :--- | :--- |
+| `2026-11-29` | [清朝的 “法制牛肉”：一份古方与现代酱牛肉做法](https://gythialy.github.io/Qing-Dynasty-Fazhi-Beef/) |
+| `2026-11-29` | [把 Open Artifact 接进 Alma：会话桥接与验收流水线](https://gythialy.github.io/Integrate-Open-Artifact-with-Alma/) |
 | `2024-10-11` | [Rust CLI 工具替代品](https://gythialy.github.io/awesome-alternatives-cli-in-rust/) |
 | `2024-09-24` | [使用 mise 管理开发运行时](https://gythialy.github.io/manage-dev-tools-by-mise/) |
 | `2024-06-08` | [基于 Cloudflare 的 Docker 代理](https://gythialy.github.io/cloudflare-docker-proxy/) |
-| `2024-06-05` | [从 ColorOS 镜像中提取 apk](https://gythialy.github.io/extract-apk-from-ColorOS-img/) |
-| `2024-05-22` | [在 macOS 平台把一加 12 ColorOS 转换为国际版](https://gythialy.github.io/howto-convert-from-ColorOS-to-Global-On-Chinese-Oneplus-12/) |
 
 [All posts →](https://gythialy.github.io/)
 
