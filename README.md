@@ -11,11 +11,11 @@
 
 | DATE | ARTICLE |
 | :--- | :--- |
+| `2026-12-18` | [Homelab 网络分段与备份恢复演练方案](https://gythialy.github.io/Homelab-Backup-Full-Weekly-Incremental-Restore-Drill/) |
 | `2026-11-30` | [从需求到验收：用 SportEditor 实战一套 Alma skill 流水线](https://gythialy.github.io/Skill-Pipeline-from-Requirement-to-Acceptance/) |
 | `2026-11-29` | [清朝的 “法制牛肉”：一份古方与现代酱牛肉做法](https://gythialy.github.io/Qing-Dynasty-Fazhi-Beef/) |
 | `2026-11-29` | [把 Open Artifact 接进 Alma：会话桥接与验收流水线](https://gythialy.github.io/Integrate-Open-Artifact-with-Alma/) |
 | `2026-08-16` | [在 ESXi 上部署 ImmortalWrt 软路由（独立数据盘 overlay 方案）](https://gythialy.github.io/Deploy-ImmortalWrt-on-ESXi/) |
-| `2024-10-11` | [Rust CLI 工具替代品](https://gythialy.github.io/awesome-alternatives-cli-in-rust/) |
 
 [All posts →](https://gythialy.github.io/)
 
